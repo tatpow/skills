@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tatpow-skills",
+  "owner": {
+    "name": "tatpow",
+    "email": "tatpowdev@gmail.com"
+  },
+  "metadata": {
+    "description": "Personal collection of AI agent skills by tatpow",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "tatpow-skills",
+      "description": "Curated AI agent skills across engineering, productivity, and content workflows",
+      "source": "./",
+      "strict": false,
+      "skills": []
+    }
+  ]
+}
