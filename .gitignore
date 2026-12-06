@@ -12,6 +12,8 @@ desktop.ini
 
 # Local artifacts
 node_modules/
+__pycache__/
+*.pyc
 *.log
 .env
 .env.*

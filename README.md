@@ -12,6 +12,12 @@ Personal collection of modular AI agent skills following the open [Agent Skills]
 
 #### Using the Skills CLI (recommended)
 
+List all available skills without installing:
+
+```bash
+npx skills add tatpow/skills --list
+```
+
 Install all skills or pick specific ones interactively:
 
 ```bash
@@ -59,11 +65,9 @@ Skills in `engineering/`, `productivity/`, and `content/` are included in the `.
 
 ### Available Skills
 
-*No skills published yet — coming soon.*
-
-| Skill | Category | Description |
-| :--- | :--- | :--- |
-| — | — | — |
+| Skill | Category | Description | Install |
+| :--- | :--- | :--- | :--- |
+| [`present-simple`](./skills/content/present-simple) | `content` | Create a reference-faithful PowerPoint deck (Simplified Native or Studio Web-First Layered PPTX) and a companion read-aloud PDF with upfront approval of mode, sources, and visuals. | `npx skills add tatpow/skills --skill present-simple` |
 
 ### Adding a New Skill
 
@@ -82,6 +86,12 @@ Licensed under the [GNU Affero General Public License v3.0](./LICENSE).
 ### Установка
 
 #### Через Skills CLI (рекомендуется)
+
+Посмотреть список всех доступных скиллов без установки:
+
+```bash
+npx skills add tatpow/skills --list
+```
 
 Установить все скиллы или выбрать нужные в интерактивном режиме:
 
@@ -130,11 +140,9 @@ skills/
 
 ### Доступные скиллы
 
-*Скиллы скоро появятся.*
-
-| Скилл | Категория | Описание |
-| :--- | :--- | :--- |
-| — | — | — |
+| Скилл | Категория | Описание | Установка |
+| :--- | :--- | :--- | :--- |
+| [`present-simple`](./skills/content/present-simple) | `content` | Создание презентации PowerPoint по визуальному референсу (Simplified Native или Studio Web-First Layered PPTX) и сопутствующего PDF-текста для выступления с предварительным согласованием режима, источников и визуала. | `npx skills add tatpow/skills --skill present-simple` |
 
 ### Как добавить новый скилл
 

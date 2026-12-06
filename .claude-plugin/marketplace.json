@@ -15,7 +15,9 @@
       "description": "Curated AI agent skills across engineering, productivity, and content workflows",
       "source": "./",
       "strict": false,
-      "skills": []
+      "skills": [
+        "./skills/content/present-simple"
+      ]
     }
   ]
 }
